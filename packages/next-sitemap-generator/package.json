@@ -1,6 +1,11 @@
 {
   "name": "@atls/next-sitemap-generator",
   "version": "0.0.5",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/nextjs.git",
+    "directory": "packages/next-sitemap-generator"
+  },
   "license": "BSD-3-Clause",
   "main": "src/index.ts",
   "bin": {
