@@ -5,7 +5,7 @@ import { ValuesStore } from '../src/providers/values.store.js'
 
 test('notifies listeners for the changed field until they unsubscribe', () => {
   const values = new ValuesStore()
-  const observed: string[] = []
+  const observed: Array<string> = []
   const listener = (value: string): void => {
     observed.push(value)
   }
