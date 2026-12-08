@@ -1,6 +1,6 @@
 import { Configuration } from '@ory/kratos-client'
 import { FrontendApi }   from '@ory/kratos-client'
-import { getDomain }     from 'tldjs'
+import tld               from 'tldjs'
 
 export class KratosClient extends FrontendApi {
   constructor({ basePath, ...props }: Partial<Configuration>) {
@@ -14,7 +14,7 @@ export class KratosClient extends FrontendApi {
       } else if (hostname.startsWith('accounts.')) {
         basePath = origin.replace('accounts.', 'identity.')
       } else {
-        basePath = `${protocol}//identity.${getDomain(hostname)}`
+        basePath = `${protocol}//identity.${tld.getDomain(hostname)}`
       }
     }
 
