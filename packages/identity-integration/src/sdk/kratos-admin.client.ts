@@ -1,6 +1,6 @@
 import { Configuration } from '@ory/kratos-client'
 import { IdentityApi }   from '@ory/kratos-client'
-import { getDomain }     from 'tldjs'
+import tld               from 'tldjs'
 
 export class KratosAdminClient extends IdentityApi {
   constructor({ basePath, ...props }: Partial<Configuration>) {
@@ -14,7 +14,7 @@ export class KratosAdminClient extends IdentityApi {
       } else if (hostname.startsWith('accounts.')) {
         basePath = origin.replace('accounts.', 'identity-admin.')
       } else {
-        basePath = `${protocol}//identity-admin.${getDomain(hostname)}`
+        basePath = `${protocol}//identity-admin.${tld.getDomain(hostname)}`
       }
     }
 

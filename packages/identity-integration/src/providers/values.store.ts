@@ -3,7 +3,7 @@ import type { UiNodeInputAttributes } from '@ory/kratos-client'
 import type { Flow }                  from './flow.interfaces.js'
 import type { Body }                  from './flow.interfaces.js'
 
-import { EventEmitter }               from 'node:events'
+import { EventEmitter } from 'events' // eslint-disable-line n/prefer-node-protocol -- consumed by the browser bundle
 
 import { isUiNodeInputAttributes }    from '@ory/integrations/ui/index.js'
 

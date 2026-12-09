@@ -125,10 +125,12 @@ const RAW_RUNTIME_STATE =
           ["@ory/client", "npm:1.20.22"],\
           ["@ory/integrations", "virtual:a29650b7eaad3692d1139d6ca50163f9c611de4f12c1b46473850e285251c23b9c7999b6fe9d59b5db61d9d37958f2e8c07243c0c5bbcd15ae669fb338f0d523#npm:1.3.1"],\
           ["@ory/kratos-client", "npm:1.3.8"],\
+          ["@types/events", "npm:3.0.3"],\
           ["@types/react", "npm:19.3.0"],\
           ["@types/react-dom", "virtual:a29650b7eaad3692d1139d6ca50163f9c611de4f12c1b46473850e285251c23b9c7999b6fe9d59b5db61d9d37958f2e8c07243c0c5bbcd15ae669fb338f0d523#npm:19.3.0"],\
           ["@types/tldjs", "npm:2.3.4"],\
           ["axios", "npm:1.10.0"],\
+          ["events", "npm:3.3.0"],\
           ["next", "virtual:a29650b7eaad3692d1139d6ca50163f9c611de4f12c1b46473850e285251c23b9c7999b6fe9d59b5db61d9d37958f2e8c07243c0c5bbcd15ae669fb338f0d523#npm:16.4.0"],\
           ["react", "npm:19.3.0"],\
           ["react-dom", "virtual:a29650b7eaad3692d1139d6ca50163f9c611de4f12c1b46473850e285251c23b9c7999b6fe9d59b5db61d9d37958f2e8c07243c0c5bbcd15ae669fb338f0d523#npm:19.3.0"],\
@@ -1381,6 +1383,15 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../.yarn/berry/cache/@types-estree-npm-1.0.9-63428f58ff-10.zip/node_modules/@types/estree/",\
         "packageDependencies": [\
           ["@types/estree", "npm:1.0.9"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@types/events", [\
+      ["npm:3.0.3", {\
+        "packageLocation": "../.yarn/berry/cache/@types-events-npm-3.0.3-aaecd7241b-10.zip/node_modules/@types/events/",\
+        "packageDependencies": [\
+          ["@types/events", "npm:3.0.3"]\
         ],\
         "linkType": "HARD"\
       }]\
